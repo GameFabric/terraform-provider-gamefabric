@@ -66,6 +66,9 @@ jobs:
       - name: Run vulnfix
         run: vulnfix -o /tmp/vuln.md < /tmp/govulncheck-output.json
 
+      - name: Regenerate licenses
+        run: make license-gen
+
       - name: Open Pull Request
         uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
         with:
