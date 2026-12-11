@@ -5,10 +5,10 @@ The list covers all supported platforms, so some entries are only part of the bi
 
 ## Go Runtime
 
-The binary includes the Go standard library and runtime (go1.27.4), licensed under BSD-3-Clause.
+The binary includes the Go standard library and runtime (go1.27.5), licensed under BSD-3-Clause.
 
-- License: https://github.com/golang/go/blob/go1.27.4/LICENSE
-- Patent grant: https://github.com/golang/go/blob/go1.27.4/PATENTS
+- License: https://github.com/golang/go/blob/go1.27.5/LICENSE
+- Patent grant: https://github.com/golang/go/blob/go1.27.5/PATENTS
 
 ## Go Modules
 
@@ -122,12 +122,12 @@ The binary includes the Go standard library and runtime (go1.27.4), licensed und
 | go.uber.org/zap | v1.28.0 | MIT | https://pkg.go.dev/go.uber.org/zap@v1.28.0?tab=licenses |
 | go.yaml.in/yaml/v2 | v2.4.4 | Apache-2.0 | https://pkg.go.dev/go.yaml.in/yaml/v2@v2.4.4?tab=licenses |
 | go.yaml.in/yaml/v3 | v3.0.5 | MIT | https://pkg.go.dev/go.yaml.in/yaml/v3@v3.0.5?tab=licenses |
-| golang.org/x/net | v0.62.0 | BSD-3-Clause | https://pkg.go.dev/golang.org/x/net@v0.62.0?tab=licenses |
+| golang.org/x/net | v0.64.0 | BSD-3-Clause | https://pkg.go.dev/golang.org/x/net@v0.64.0?tab=licenses |
 | golang.org/x/oauth2 | v0.37.0 | BSD-3-Clause | https://pkg.go.dev/golang.org/x/oauth2@v0.37.0?tab=licenses |
-| golang.org/x/sys/unix | v0.49.0 | BSD-3-Clause | https://pkg.go.dev/golang.org/x/sys/unix@v0.49.0?tab=licenses |
-| golang.org/x/sys/windows | v0.49.0 | BSD-3-Clause | https://pkg.go.dev/golang.org/x/sys/windows@v0.49.0?tab=licenses |
-| golang.org/x/term | v0.47.0 | BSD-3-Clause | https://pkg.go.dev/golang.org/x/term@v0.47.0?tab=licenses |
-| golang.org/x/text | v0.43.0 | BSD-3-Clause | https://pkg.go.dev/golang.org/x/text@v0.43.0?tab=licenses |
+| golang.org/x/sys/unix | v0.50.0 | BSD-3-Clause | https://pkg.go.dev/golang.org/x/sys/unix@v0.50.0?tab=licenses |
+| golang.org/x/sys/windows | v0.50.0 | BSD-3-Clause | https://pkg.go.dev/golang.org/x/sys/windows@v0.50.0?tab=licenses |
+| golang.org/x/term | v0.48.0 | BSD-3-Clause | https://pkg.go.dev/golang.org/x/term@v0.48.0?tab=licenses |
+| golang.org/x/text | v0.44.0 | BSD-3-Clause | https://pkg.go.dev/golang.org/x/text@v0.44.0?tab=licenses |
 | golang.org/x/time/rate | v0.16.0 | BSD-3-Clause | https://pkg.go.dev/golang.org/x/time/rate@v0.16.0?tab=licenses |
 | gomodules.xyz/jsonpatch/v2 | v2.5.0 | Apache-2.0 | https://pkg.go.dev/gomodules.xyz/jsonpatch/v2@v2.5.0?tab=licenses |
 | google.golang.org/genproto/googleapis/api | v0.0.0-20261019180522-ce908d29299b | Apache-2.0 | https://pkg.go.dev/google.golang.org/genproto/googleapis/api@v0.0.0-20261019180522-ce908d29299b?tab=licenses |
